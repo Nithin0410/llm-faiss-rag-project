@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-core
+langgraph
+langsmith
+ollama
+langchain-huggingface
+sentence-transformers
+transformers
+faiss-cpu
+pypdf
+streamlit
+
+
